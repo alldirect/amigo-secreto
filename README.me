@@ -1,0 +1,31 @@
+# Sorteio de Amigo Secreto (JavaScript)
+
+Este é um aplicativo simples de **sorteio de amigo secreto** feito em HTML, CSS e JavaScript.
+
+## Funcionalidades
+
+- Adicione nomes de amigos em uma lista, com validação para nomes duplicados (não diferencia maiúsculas e minúsculas).
+- Cada nome é salvo com letras maiúsculas.
+- Sorteio aleatório entre os amigos cadastrados.
+- Validação para campos obrigatórios e para garantir que há ao menos um amigo antes do sorteio.
+- A lista é exibida dinamicamente conforme os amigos são adicionados.
+
+## Como usar
+
+1. **Digite o nome do amigo** no campo de texto.
+2. Clique em **"Adicionar"**.  
+   - O nome será salvo na lista e exibido abaixo.
+   - Se o nome já existe ou estiver vazio, aparecerá uma mensagem de alerta.
+3. Quando quiser fazer o sorteio, clique em **"Sortear"**.  
+   - O nome sorteado será exibido na tela com a mensagem:  
+     `"O amigo secreto sorteado é: <Nome>"`
+
+## Estrutura do código
+
+- `amigosList`: array que armazena todos os nomes já inseridos.
+- `adicionarAmigo()`: função responsável por validar, tratar e adicionar os nomes à lista.
+- `sortearAmigo()`: realiza o sorteio, exibindo o resultado com mensagem. Valida se há nomes na lista antes do sorteio.
+
+## Requisitos
+
+- Navegador moderno com suporte a JavaScript.
